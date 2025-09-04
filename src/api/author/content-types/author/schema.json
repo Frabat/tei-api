@@ -4,30 +4,35 @@
   "info": {
     "singularName": "author",
     "pluralName": "authors",
-    "displayName": "Author",
-    "description": "Create authors for your content"
+    "displayName": "Author"
   },
   "options": {
-    "draftAndPublish": false
+    "draftAndPublish": true
   },
   "pluginOptions": {},
   "attributes": {
+    "persName": {
+      "type": "string"
+    },
     "name": {
       "type": "string"
     },
-    "avatar": {
-      "type": "media",
-      "multiple": false,
-      "required": false,
-      "allowedTypes": ["images", "files", "videos"]
-    },
-    "email": {
+    "birth": {
       "type": "string"
     },
-    "articles": {
+    "death": {
+      "type": "string"
+    },
+    "nationality": {
+      "type": "string"
+    },
+    "langKnowledge": {
+      "type": "string"
+    },
+    "works": {
       "type": "relation",
       "relation": "oneToMany",
-      "target": "api::article.article",
+      "target": "api::work.work",
       "mappedBy": "author"
     }
   }
